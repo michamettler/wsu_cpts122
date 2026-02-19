@@ -1,0 +1,42 @@
+Generated on: 11/6/2025
+
+Name: Mort,Kris
+Total Absences: 1
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: Willis,Bruce
+Total Absences: 1
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: Smith,Jane
+Total Absences: 2
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: Sam,Theo
+Total Absences: 1
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: Payton,Ella
+Total Absences: 2
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: James,Hannah
+Total Absences: 1
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: Art,Bruce
+Total Absences: 1
+Most Recent Absence: 11/6/2025
+-------------------------
+Name: Leinart,Timothy
+Total Absences: 0
+Most Recent Absence: None
+-------------------------
+Name: Beck,Sara
+Total Absences: 0
+Most Recent Absence: None
+-------------------------
+Name: Smith,John
+Total Absences: 0
+Most Recent Absence: None
+-------------------------
